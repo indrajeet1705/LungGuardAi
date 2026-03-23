@@ -1,0 +1,22 @@
+{
+  "classes": [
+    "adenocarcinoma",
+    "large_cell_carcinoma",
+    "normal",
+    "squamous_cell_carcinoma"
+  ],
+  "class_to_idx": {
+    "adenocarcinoma": 0,
+    "large_cell_carcinoma": 1,
+    "normal": 2,
+    "squamous_cell_carcinoma": 3
+  },
+  "idx_to_class": {
+    "0": "adenocarcinoma",
+    "1": "large_cell_carcinoma",
+    "2": "normal",
+    "3": "squamous_cell_carcinoma"
+  },
+  "best_val_acc": 94.44444444444444,
+  "test_acc": 85.07936507936508
+}

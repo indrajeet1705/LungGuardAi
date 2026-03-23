@@ -1,0 +1,26 @@
+{
+  "feature_cols": [
+    "GENDER",
+    "AGE",
+    "SMOKING",
+    "YELLOW_FINGERS",
+    "ANXIETY",
+    "PEER_PRESSURE",
+    "CHRONIC DISEASE",
+    "FATIGUE",
+    "ALLERGY",
+    "WHEEZING",
+    "ALCOHOL CONSUMING",
+    "COUGHING",
+    "SHORTNESS OF BREATH",
+    "SWALLOWING DIFFICULTY",
+    "CHEST PAIN"
+  ],
+  "classes": [
+    "No Cancer",
+    "Cancer"
+  ],
+  "accuracy": 0.8548387096774194,
+  "cv_mean": 0.9094658910629297,
+  "cv_std": 0.029734870644653705
+}

@@ -1,0 +1,75 @@
+{
+  "feature_cols": [
+    "Age",
+    "Gender",
+    "Air Pollution",
+    "Alcohol use",
+    "Dust Allergy",
+    "OccuPational Hazards",
+    "Genetic Risk",
+    "chronic Lung Disease",
+    "Balanced Diet",
+    "Obesity",
+    "Smoking",
+    "Passive Smoker",
+    "Chest Pain",
+    "Coughing of Blood",
+    "Fatigue",
+    "Weight Loss",
+    "Shortness of Breath",
+    "Wheezing",
+    "Swallowing Difficulty",
+    "Clubbing of Finger Nails",
+    "Frequent Cold",
+    "Dry Cough",
+    "Snoring"
+  ],
+  "classes": [
+    "High",
+    "Low",
+    "Medium"
+  ],
+  "accuracy": 1.0,
+  "top_features": [
+    [
+      "Coughing of Blood",
+      0.16477935016155243
+    ],
+    [
+      "Alcohol use",
+      0.09766148030757904
+    ],
+    [
+      "Passive Smoker",
+      0.06938551366329193
+    ],
+    [
+      "Smoking",
+      0.06229623779654503
+    ],
+    [
+      "Fatigue",
+      0.05907585471868515
+    ],
+    [
+      "Wheezing",
+      0.052455104887485504
+    ],
+    [
+      "OccuPational Hazards",
+      0.04779684171080589
+    ],
+    [
+      "Swallowing Difficulty",
+      0.04711110144853592
+    ],
+    [
+      "Dust Allergy",
+      0.04667503759264946
+    ],
+    [
+      "chronic Lung Disease",
+      0.043734293431043625
+    ]
+  ]
+}
